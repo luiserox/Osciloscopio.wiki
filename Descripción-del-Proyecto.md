@@ -10,6 +10,6 @@
 - Selector de activación de Grid
 
 ## El desarrollo del Proyecto se puede dividir en 3 grandes etapas>
-- Circuito de Adquisición y Acondicionamiento Analógico
-- Microcontrolador
-- Software - Interfaz
+1. Circuito de Adquisición y Acondicionamiento Analógico
+2. Microcontrolador
+3. Software - Interfaz
