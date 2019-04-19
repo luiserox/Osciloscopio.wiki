@@ -1,8 +1,7 @@
 Universidad Simón Bolívar
 Departamento de Electrónica y Circuitos
 EC-3182 - Laboratorio de Proyectos II
-
-
+![https://github.com/luiserox/Osciloscopio/blob/master/capturas%20osciloscopio/20kHz.png]!
 **Sistema de Adquisición y Visualización de datos para un Osciloscopio de 4 Canales**
 
 Integrantes:
