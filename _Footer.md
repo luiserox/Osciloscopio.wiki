@@ -1,1 +1,0 @@
-![](https://github.com/luiserox/Osciloscopio/blob/master/Osciloscopio%20final/Interfaz%20Grafica/logo.png)
