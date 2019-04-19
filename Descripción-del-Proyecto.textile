@@ -1,3 +1,9 @@
  El Osciloscopio tendrá las siguientes especificaciones:
-2 Canales Analógicos de 12 bits c/u a una velocidad de muestreo de 1KHz
-2 Canales Digitales de 1 bits c/u a una velocidad de muestreo de 1KHz
+2 Canales Analógicos de 12 bits c/u a una velocidad de transferencia de 1KHz
+2 Canales Digitales de 1 bits c/u a una velocidad de transferencia de 1KHz
+
+Por otro lado, la Interfaz Grafica deberá contener:
+-Selector del Canales
+- Selector de base de tiempo de 3 niveles (10Hz - 100Hz - 1KHz)
+- Selector de amplitud de 3 niveles (0.3V - 1.0V - 3.0V)
+- Selector de activación de Grid
